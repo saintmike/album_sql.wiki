@@ -54,7 +54,7 @@ FK | Id_fotografia | Int | Identificador 			de fotografía | NOT 			NULL
 </html>
 
 La tabla contiene detalles de las fotografías almacenadas como tipo de imagen, fecha de creación y fecha de modificación.
-Relación: fotografía log y fotografía
+<br>Relación: fotografía log y fotografía
 
 
 # tabla fotografia_logs
@@ -77,7 +77,7 @@ FK | Id_fotografia_detalle | Int | Identificador 			único del detalle fotograf�
 </html>
 
 La tabla contiene un histórico de cambios realizados en las imágenes, como altas bajas y cambios. 
-Relación: Fotografía detalle
+<br>Relación: Fotografía detalle
 
 
 
@@ -111,7 +111,7 @@ PK | Id_album | Int | Id 			del álbum | NOT 			NULL, IDENTITY AUTO INCREMENT
 </body>
 </html>
 La tabla contiene los álbumes existentes 
-Relación: 1:N Tabla documento
+<br>Relación: 1:N Tabla documento
 
 
 Tabla Categoria
@@ -131,6 +131,6 @@ PK | Id_categoria | Int | Identificador 			único de la categoría | NOT 			NULL
 </body>
 </html>
 La tabla de categoría es un catálogo con las categorías disponibles (ejemplo, familia, amigos, selfies, lugares, etc.)
-Relación : N:M Tabla documento
+<br>Relación : N:M Tabla documento
 
 
