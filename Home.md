@@ -86,12 +86,16 @@ La tabla contiene un histórico de cambios realizados en las imágenes, como alt
 <head>
 </head>
 <body lang="es-MX">
-  | Columnas | Tipo 			de dato | descripción | Restricción
+
+
+  | Columnas | Tipo de 			dato | descripción | Restricción
 -- | -- | -- | -- | --
-PK | Id_documento | Int | Id 			del documento | NOT 			NULL, IDENTITY AUTO INCREMENT
-FK | Id_album | Int | Id 			del documento | NOT 			NULL
-FK | Id_categoria | Int | Id 			categoría | NOT 			NULL
+PK | Id_documento | Int | Id del 			documento | NOT 			NULL, IDENTITY AUTO INCREMENT
+FK | Id_album | Int | Id del 			documento | NOT NULL
+FK | Id_categoria | Int | Id 			categoría | NOT NULL
   | Descripción_categoria | NVARCHAR2(50) | Descripción 			de la categoría | NULL
+
+
 </body>
 </html>
 Tabla documento contiene detalles de la fotografía intermediaria entre catálogos Album y categorías
