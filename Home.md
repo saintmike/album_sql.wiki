@@ -1,1 +1,1 @@
-Welcome to the album_sql wiki!
+Este es un ejercicio para generar una BD con atomicidad
